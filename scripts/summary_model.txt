@@ -1,0 +1,21 @@
+Summary Object (v1)
+
+- title: string
+- system: string
+
+- overview: string
+
+- prerequisites:
+  - list of strings
+
+- procedure:
+  - ordered list of strings
+
+- failure_points:
+  - list of strings
+
+- escalation:
+  - list of strings
+
+- source_file: string
+- generated_timestamp: datetime
